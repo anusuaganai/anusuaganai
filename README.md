@@ -30,7 +30,7 @@ Git • GitHub • VS Code
 ## 🚀 Featured Project
 
 ### ✨ GlowGram
-An AI-powered entertainment and content creation platform that helps users generate captions, hashtags, song suggestions, and personalized content ideas from their photos.
+An AI-powered entertainment and content creation platform that helps users generate captions, hashtags, song suggestions, and personalized content ideas from their photos
 
 ## 📚 About Me
 
